@@ -12,8 +12,13 @@ My code
 | ------- |
 | [0066-plus-one](https://github.com/ro9ie-coder/Leetcode/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/ro9ie-coder/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0326-power-of-three](https://github.com/ro9ie-coder/Leetcode/tree/master/0326-power-of-three) |
 ## String
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/ro9ie-coder/Leetcode/tree/master/0171-excel-sheet-column-number) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/ro9ie-coder/Leetcode/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
