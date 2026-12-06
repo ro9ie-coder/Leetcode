@@ -12,6 +12,7 @@ My code
 | ------- |
 | [0066-plus-one](https://github.com/ro9ie-coder/Leetcode/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/ro9ie-coder/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/ro9ie-coder/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ro9ie-coder/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/ro9ie-coder/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/ro9ie-coder/Leetcode/tree/master/0412-fizz-buzz) |
@@ -30,6 +31,7 @@ My code
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/ro9ie-coder/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ro9ie-coder/Leetcode/tree/master/0326-power-of-three) |
 ## Binary Search
 |  |
@@ -43,5 +45,6 @@ My code
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/ro9ie-coder/Leetcode/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ro9ie-coder/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
