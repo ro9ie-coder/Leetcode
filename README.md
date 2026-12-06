@@ -14,10 +14,12 @@ My code
 | [0171-excel-sheet-column-number](https://github.com/ro9ie-coder/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0326-power-of-three](https://github.com/ro9ie-coder/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/ro9ie-coder/Leetcode/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/ro9ie-coder/Leetcode/tree/master/0412-fizz-buzz) |
 ## String
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/ro9ie-coder/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0412-fizz-buzz](https://github.com/ro9ie-coder/Leetcode/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
 | ------- |
@@ -26,4 +28,8 @@ My code
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/ro9ie-coder/Leetcode/tree/master/0367-valid-perfect-square) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/ro9ie-coder/Leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
