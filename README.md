@@ -12,6 +12,7 @@ My code
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/ro9ie-coder/Leetcode/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/ro9ie-coder/Leetcode/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/ro9ie-coder/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/ro9ie-coder/Leetcode/tree/master/0231-power-of-two) |
